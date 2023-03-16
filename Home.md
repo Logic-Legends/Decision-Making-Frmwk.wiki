@@ -19,9 +19,10 @@
 
 CYF will be closed 8 April but by this point you should not touch your MVP and only work on your presentation
 
-**15 April- Internal Demos**
+15 April- Internal Demos
 
 Final Demo will be at 20 April so by this plan after 1st of April we are not allowed to work on our project so we will miss last Saturday and Sunday of the print 4.
 
 Can we think about an alternative plan for our time?
+
 Another thing is about our presentation for Saturday. Do we need to have a ticket about it and specify its content?
